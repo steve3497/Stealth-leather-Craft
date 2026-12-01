@@ -1,6 +1,10 @@
 /* Inner pages */
 .page-hero {
-  padding: calc(var(--nav-height) + 3.5rem) 0 var(--space-7);
+  padding: calc(var(--nav-height) + 3.5rem) 0 var(--space-6);
+}
+
+.page-hero__inner {
+  max-width: 40rem;
 }
 
 .page-hero__label {
@@ -18,9 +22,84 @@
 }
 
 .page-hero p {
-  max-width: 40ch;
+  max-width: 42ch;
   color: var(--text-muted);
   font-size: var(--text-md);
+}
+
+.section--tight-top {
+  padding-top: 0;
+}
+
+.page-panel {
+  max-width: 42rem;
+}
+
+.page-panel--narrow {
+  max-width: 36rem;
+  display: grid;
+  gap: 1.15rem;
+}
+
+.page-panel--narrow .heading-product {
+  margin-bottom: 0.25rem;
+}
+
+.page-invite {
+  margin-top: var(--space-8);
+  padding-top: var(--space-7);
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+  text-align: left;
+}
+
+.page-invite .body-editorial {
+  max-width: 40ch;
+}
+
+.page-invite .custom-simple__actions {
+  justify-content: flex-start;
+  margin-top: 0.35rem;
+}
+
+/* Category list */
+.category-list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.category-list li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.category-list__index {
+  color: var(--text-muted);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  font-size: var(--text-xs);
+  padding-top: 0.35rem;
+}
+
+.category-list .heading-product {
+  margin-bottom: 0.35rem;
+}
+
+.category-list p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  max-width: 36ch;
 }
 
 /* Contact */
@@ -33,11 +112,38 @@
 .contact-grid--simple {
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-6);
+  align-items: stretch;
 }
 
 .contact-card {
   border-top: 1px solid var(--line);
-  padding: var(--space-5) 0;
+  padding: var(--space-5) 0 var(--space-2);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  gap: 0.85rem;
+  align-content: start;
+}
+
+.contact-card .heading-product {
+  margin: 0;
+}
+
+.contact-card .body-editorial {
+  margin: 0;
+  max-width: none;
+}
+
+.contact-card .btn {
+  justify-self: start;
+  margin-top: 0.35rem;
+}
+
+.contact-card__meta {
+  margin: 0;
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 .contact-card__icon {
@@ -46,7 +152,6 @@
   justify-content: center;
   width: 2.75rem;
   height: 2.75rem;
-  margin-bottom: var(--space-4);
   color: var(--color-text-dark);
   opacity: 0.88;
   transition: color 220ms ease, opacity 220ms ease;
@@ -68,5 +173,10 @@
   .contact-grid,
   .contact-grid--simple {
     grid-template-columns: 1fr;
+  }
+
+  .category-list li {
+    grid-template-columns: 2.75rem 1fr;
+    gap: 1rem;
   }
 }
