@@ -82,6 +82,14 @@
   max-width: 40rem;
 }
 
+.page-invite--center {
+  margin-inline: auto;
+  justify-items: center;
+  text-align: center;
+  max-width: 36rem;
+  padding-top: var(--space-6);
+}
+
 .page-invite .heading-section {
   margin: 0;
 }
@@ -90,9 +98,17 @@
   max-width: 40ch;
 }
 
+.page-invite--center .body-editorial {
+  text-align: center;
+}
+
 .page-invite .custom-simple__actions {
   justify-content: flex-start;
   margin-top: 0.25rem;
+}
+
+.page-invite--center .custom-simple__actions {
+  justify-content: center;
 }
 
 /* Category list */
