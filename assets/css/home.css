@@ -210,6 +210,11 @@
   align-items: center;
 }
 
+.about-simple--text {
+  grid-template-columns: 1fr;
+  max-width: 40rem;
+}
+
 .about-simple .btn {
   margin-top: 0.5rem;
   justify-self: start;
