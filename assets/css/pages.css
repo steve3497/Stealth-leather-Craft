@@ -163,6 +163,13 @@
   align-items: stretch;
 }
 
+.contact-grid--pair {
+  grid-template-columns: repeat(2, minmax(0, 22rem));
+  gap: var(--space-7);
+  align-items: stretch;
+  justify-content: start;
+}
+
 .contact-card {
   padding: 0 0 var(--space-2);
   display: grid;
@@ -218,7 +225,8 @@
 
 @media (max-width: 900px) {
   .contact-grid,
-  .contact-grid--simple {
+  .contact-grid--simple,
+  .contact-grid--pair {
     grid-template-columns: 1fr;
   }
 
